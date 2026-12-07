@@ -175,7 +175,6 @@ footer {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12%;
-    padding-left: %;
     
 }
 
@@ -343,15 +342,13 @@ footer {
 }
 
 .detail-image {
-    aspect-ratio: 1.7;
+    /* aspect-ratio: 1.7; */
     overflow: hidden;
     background: #ddd
 }
 
-.detail-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+.detail-image video{
+    vertical-align: middle;
     display: block
 }
 

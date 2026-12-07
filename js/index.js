@@ -31,7 +31,7 @@ function detailPop(items){
     projectDetails.classList.add("active");
     card.classList.add("active");
     detailCard.innerHTML = `
-        <div class="detail-number">PROJECT ${items[idx].id}</div><div class="detail-image"><img src="${items[idx].image}" alt="${items[idx].alt}"></div>
+        <div class="detail-number">PROJECT ${items[idx].id}</div><div class="detail-image"><video controls src="${items[idx].video}" width="640"></video></div>
         <div class="detail-text"><h3>${items[idx].title}</h3><p>${items[idx].description}</p><dl><div><dt>제작기간</dt><dd>${items[idx].productionPeriod}</dd></div><div><dt>프로그램</dt><dd>${items[idx].program}</dd></div><div><dt>기여도</dt><dd>${items[idx].contribution}</dd></div></dl></div>
     `;
     document.body.classList.add("modal-open");
